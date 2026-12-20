@@ -44,7 +44,7 @@ Instead of using complicated VBA macros, Power Query scripts, or newer Excel-onl
 >
 > 🔗 **Video Demo Link:** [Insert Your Video Demo Link Here](https://your-video-link-here.com)
 >
-> *(Tip: Upload your screen recording to YouTube, Google Drive, or Loom, then replace the placeholder URL above with your real link!)*
+
 
 ---
 
