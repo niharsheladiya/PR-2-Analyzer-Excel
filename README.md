@@ -42,7 +42,7 @@ Instead of using complicated VBA macros, Power Query scripts, or newer Excel-onl
 
 > **Want to see Analyser in action?** Watch the complete walkthrough video below:
 >
-> 🔗 **Video Demo Link:** [Insert Your Video Demo Link Here](https://your-video-link-here.com)
+> 🔗 **Video Demo Link:** [Insert Your Video Demo Link Here](https://drive.google.com/file/d/1AExeMiR7CFmT9RSP_GTDQZ7G8IuyZeD6/view?usp=sharing)
 >
 
 
